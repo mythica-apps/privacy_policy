@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Privacy Policy for Go Trainer, an app for learning and playing Go with an on-device AI."
+    />
+    <title>Privacy Policy | Go Trainer</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        line-height: 1.65;
+      }
+
+      body {
+        margin: 0;
+        background: #f6f1e7;
+        color: #1f1c18;
+      }
+
+      main {
+        width: min(760px, calc(100% - 40px));
+        margin: 48px auto;
+        padding: 48px;
+        box-sizing: border-box;
+        background: #fffdf8;
+        border: 1px solid #e3d9c6;
+        border-radius: 20px;
+        box-shadow: 0 16px 48px rgb(31 28 24 / 8%);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.25;
+        color: #2b2620;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(2rem, 7vw, 3rem);
+      }
+
+      h2 {
+        margin-top: 2rem;
+        font-size: 1.25rem;
+      }
+
+      p,
+      ul {
+        margin: 0.75rem 0;
+      }
+
+      a {
+        color: #8c2f23;
+      }
+
+      .effective-date {
+        margin-bottom: 2rem;
+        color: #6a6155;
+      }
+
+      footer {
+        margin-top: 2.5rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid #e3d9c6;
+        color: #6a6155;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          width: 100%;
+          margin: 0;
+          padding: 32px 22px;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+        }
+      }
+
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #14120e;
+          color: #ece5d6;
+        }
+
+        main {
+          background: #1d1a15;
+          border-color: #3a342a;
+        }
+
+        h1,
+        h2 {
+          color: #f1e9da;
+        }
+
+        a {
+          color: #e08b7e;
+        }
+
+        .effective-date,
+        footer {
+          color: #a89f8e;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">
+          Go Trainer &middot; Effective date: December 12, 2026
+        </p>
+      </header>
+
+      <p>
+        Mythica Studio ("we", "us", or "our") provides Go Trainer, a mobile
+        application for learning and playing the board game Go, with lessons,
+        life-and-death puzzles, games against an on-device AI, and online games
+        against other players. This Privacy Policy explains how information is
+        handled when you use the application.
+      </p>
+
+      <h2>Summary</h2>
+      <p>
+        Go Trainer does not require an account. Your lessons, games, and
+        settings are stored locally on your device, and the AI runs on your
+        device. Only if you choose to play online does the app use Google
+        Firebase, with an anonymous identifier and a display name you choose, to
+        relay moves between players. The app has no ads and no analytics or
+        crash reporting tools. We do not sell or rent your information.
+      </p>
+
+      <h2>Information processed on your device</h2>
+      <p>
+        To provide its features, Go Trainer stores the following information
+        locally:
+      </p>
+      <ul>
+        <li>learning progress, such as the lessons you have completed;</li>
+        <li>
+          games, including the game in progress and the history of finished
+          games (in SGF format), including online games;
+        </li>
+        <li>
+          application preferences, including board size, AI level, sound,
+          vibration, theme, coordinate display, and win-rate display; and
+        </li>
+        <li>
+          online play details: the display name you choose, your current game
+          room, and the list of players you have blocked.
+        </li>
+      </ul>
+      <p>
+        The neural network used to play against you, suggest moves, and estimate
+        win rates runs entirely on your device. Your board positions are not
+        sent to Mythica Studio or any other server for analysis.
+      </p>
+
+      <h2>Online play</h2>
+      <p>
+        Online play uses Google Firebase (Authentication and Cloud Firestore).
+        The first time you open online play, the app signs in with an anonymous
+        account: a random identifier that is not linked to your name, email
+        address, or phone number. While you play online, the following data is
+        stored on Firebase:
+      </p>
+      <ul>
+        <li>
+          your anonymous identifier and display name (up to 20 characters),
+          visible to your opponent;
+        </li>
+        <li>
+          game rooms: room code, board size, komi, time control, colors, status,
+          and result. Anyone with the room code can see a room while it is
+          waiting for a second player; after that, only the two players can;
+        </li>
+        <li>
+          moves, dead-stone proposals, and resignations, with server timestamps,
+          used to synchronize the game and run the clocks;
+        </li>
+        <li>
+          a "still connected" signal sent about every 15 seconds during a game,
+          used to detect when a player has left;
+        </li>
+        <li>
+          preset chat phrases (there is no free-text chat), visible only to the
+          two players;
+        </li>
+        <li>
+          quick-match queue entries, removed once you are matched or cancel;
+          and
+        </li>
+        <li>
+          player reports, containing the room, both players' identifiers, and
+          the reason (abuse, cheating, or other), readable only by us.
+        </li>
+      </ul>
+      <p>
+        To protect online play from abuse, the app uses Firebase App Check,
+        which relies on Play Integrity on Android and App Attest or DeviceCheck
+        on iOS to confirm that requests come from the genuine app. These
+        services return only a verification result to us. As with any network
+        connection, Firebase also receives technical information such as your IP
+        address in order to serve requests.
+      </p>
+      <p>
+        If you never open online play, the app does not connect to Firebase and
+        no data leaves your device.
+      </p>
+
+      <h2>Data collection, sharing, and advertising</h2>
+      <p>
+        Go Trainer does not show ads and does not use Google Analytics, Firebase
+        Crashlytics, or any other analytics, tracking, or advertising tools. The
+        app does not access your contacts, location, camera, microphone, or
+        photos.
+      </p>
+      <p>
+        We do not collect information that tells us who you are, such as your
+        name, email address, or phone number. We do not sell, rent, or share
+        your information with third parties for marketing. Google processes the
+        online play data described above as our service provider under the
+        <a href="https://firebase.google.com/support/privacy"
+          >Firebase privacy terms</a
+        >
+        and the
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+        On iOS, App Attest and DeviceCheck are provided by Apple under the
+        <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
+      </p>
+
+      <h2>Data storage, security, and retention</h2>
+      <p>
+        Your progress, games, and settings are stored in the application's
+        private storage on your device. The mobile operating system's security
+        controls protect that storage from ordinary access by other apps. No
+        method of storage is completely secure, so you should keep your device
+        and operating system protected and up to date.
+      </p>
+      <p>
+        Online play data is encrypted in transit. Server-side access rules let
+        only the players in a room read its moves, chat, and connection status,
+        and let each player write only their own data.
+      </p>
+      <p>
+        Data on your device remains until you clear the application's data or
+        uninstall the application; your anonymous account is then no longer
+        linked to you. Online game rooms and player reports are kept on Firebase
+        to support games and handle violations, and we may delete old data at
+        any time. To request deletion of online data, contact us with the room
+        code or display name you used. Because accounts are anonymous, we have
+        no other way to identify which data is yours.
+      </p>
+
+      <h2>Children's privacy</h2>
+      <p>
+        Go Trainer is a general-audience app for Go beginners. We do not
+        knowingly collect personal information from children. Online play shows
+        only a name chosen by the player and preset chat phrases; parents and
+        guardians should advise children not to use their real name as a
+        display name.
+      </p>
+
+      <h2>International use</h2>
+      <p>
+        Your progress, games, and settings stay on your device. Online play data
+        may be processed by Google on servers located outside your country.
+      </p>
+
+      <h2>Changes to this Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy when the application's features or data
+        practices change. We will publish the revised policy on this page and
+        update the effective date. Material changes may also be communicated
+        within the application where appropriate.
+      </p>
+
+      <h2>Contact us</h2>
+      <p>
+        If you have questions, concerns, or requests about privacy, contact:
+      </p>
+      <p>
+        Mythica Studio<br />
+        Email:
+        <a href="mailto:mythica.apps@gmail.com">mythica.apps@gmail.com</a>
+      </p>
+
+      <footer>
+        <p>&copy; 2026 Mythica Studio. All rights reserved.</p>
+      </footer>
+    </main>
+  </body>
+</html>
